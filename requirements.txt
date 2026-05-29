@@ -1,0 +1,38 @@
+# ─── Web framework ────────────────────────────────────────────────────────────
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.12      # file uploads
+
+# ─── LLM — universal provider interface ──────────────────────────────────────
+# Supports: Claude, GPT, Gemini, Ollama, any OpenAI-compatible endpoint
+litellm==1.52.0
+
+# ─── AI chains + RAG ─────────────────────────────────────────────────────────
+langchain==0.3.7
+langchain-community==0.3.7    # document loaders
+langgraph==0.2.45             # agent engine (ReAct loop)
+
+# ─── Structured outputs (Instructor) ─────────────────────────────────────────
+# Forces valid JSON/Pydantic from any LLM — eliminates retry waste
+instructor==1.6.3
+
+# ─── Database ─────────────────────────────────────────────────────────────────
+supabase==2.9.0               # Supabase client + pgvector
+
+# ─── Token counting ───────────────────────────────────────────────────────────
+tiktoken==0.8.0               # accurate token counts before sending
+
+# ─── PDF processing (RAG document upload) ────────────────────────────────────
+pdfplumber==0.11.4
+
+# ─── HTTP client (agent http_request tool) ───────────────────────────────────
+httpx==0.27.2
+
+# ─── Async + retry ───────────────────────────────────────────────────────────
+tenacity==9.0.0
+
+# ─── Environment ─────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+
+# ─── Validation ──────────────────────────────────────────────────────────────
+pydantic==2.9.2
